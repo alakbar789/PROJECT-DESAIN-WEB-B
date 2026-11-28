@@ -1,4 +1,3 @@
-/* --- INDEKS & LOGIN PAGE STYLES --- */
 :root {
     --bg-dark: #0d0f12;
     --bg-card: #161a20;
@@ -83,7 +82,7 @@ a {
     text-transform: uppercase;
 }
 
-.main-nav a.active, 
+.main-nav a.active,
 .main-nav a:hover {
     color: var(--primary-color);
 }
