@@ -26,8 +26,8 @@
 
             <div class="header-actions">
                 <button type="button" class="btn-cart-header" id="open-cart-btn" title="Keranjang Belanja">
-                    <img src="Icons/keranjang.svg" class="cart-icon" alt="Keranjang Belanja" width="20" height="20"
-                        padding="20">
+                    <img src="Icons/keranjang.svg" class="cart-icon" alt="Keranjang Belanja" width="20" height="20">
+                    <span class="cart-badge" id="cart-count">0</span>
                 </button>
                 <a href="login.html" class="btn-logout">LOG OUT</a>
             </div>
@@ -49,44 +49,60 @@
                 </nav>
             </div>
 
-            <!-- Hero Feature Showcase -->
             <div class="featured-section">
-                <article class="hero-banner">
+                <article class="hero-banner" id="hero-banner">
                     <div class="hero-overlay"></div>
                     <div class="hero-content">
                         <span class="badge-featured">Featured Game</span>
-                        <h1 class="hero-title">Black Myth: Wukong</h1>
-                        <p class="hero-description">
+                        <h1 class="hero-title" id="hero-title">Black Myth: Wukong</h1>
+                        <p class="hero-description" id="hero-description">
                             Jadilah Yang Terpilih. Bertahanlah di dunia hiper-realistis tanpa panduan manja, di mana
                             setiap kesalahan sepersekian detik dibayar dengan kematian.
                         </p>
-                        <button class="btn-primary">Beli Sekarang</button>
+                        <p class="hero-price" id="hero-price">Rp 699.999</p>
+                        <button class="btn-primary" id="hero-buy-btn">Beli Sekarang</button>
                     </div>
                 </article>
 
                 <aside class="sidebar-games">
-                    <div class="side-item active">
+                    <div class="side-item"
+                        data-title="Battlefield 6"
+                        data-img="img/bf6.jpg"
+                        data-price="Rp 799.000"
+                        data-desc="Terjun ke medan perang skala besar modern dengan kehancuran lingkungan dinamis, pertempuran kendaraan tempur, dan aksi FPS intens.">
                         <img src="img/bf6.jpg" alt="Battlefield 6" class="side-game-img">
                         <div class="side-info">
                             <h4>Battlefield 6</h4>
                             <p>FPS / Action</p>
                         </div>
                     </div>
-                    <div class="side-item">
+                    <div class="side-item"
+                        data-title="Monster Hunter Wilds"
+                        data-img="img/monster.jpg"
+                        data-price="Rp 869.000"
+                        data-desc="Buru monster raksasa di ekosistem liar yang terus berubah cuaca dan medannya, lengkap dengan senjata serta taktik berburu baru.">
                         <img src="img/monster.jpg" alt="Monster Hunter" class="side-game-img">
                         <div class="side-info">
                             <h4>Monster Hunter Wilds</h4>
                             <p>RPG / Adventure</p>
                         </div>
                     </div>
-                    <div class="side-item">
+                    <div class="side-item active"
+                        data-title="Black Myth: Wukong"
+                        data-img="img/wukong.jpg"
+                        data-price="Rp 699.999"
+                        data-desc="Jadilah Yang Terpilih. Bertahanlah di dunia hiper-realistis tanpa panduan manja, di mana setiap kesalahan sepersekian detik dibayar dengan kematian.">
                         <img src="img/wukong.jpg" alt="Black Myth Wukong" class="side-game-img">
                         <div class="side-info">
                             <h4>Black Myth Wukong</h4>
                             <p>Action RPG</p>
                         </div>
                     </div>
-                    <div class="side-item">
+                    <div class="side-item"
+                        data-title="Rainbow Six Siege"
+                        data-img="img/r6.jpg"
+                        data-price="Rp 229.000"
+                        data-desc="Pertempuran taktis 5v5 jarak dekat yang mengutamakan strategi tim, pemilihan operator unik, dan penghancuran taktis.">
                         <img src="img/r6.jpg" alt="Rainbow Six Siege" class="side-game-img">
                         <div class="side-info">
                             <h4>Rainbow Six Siege</h4>
@@ -97,11 +113,10 @@
             </div>
         </section>
 
-        <!-- Kategori: Trending -->
         <section id="trending" class="game-category-section">
             <div class="section-header">
                 <h2 class="category-title">
-                    <img src="Icons/fire.svg" width="20" margin="30" padding="30" alt="Fire Icon">Trending Game
+                    <img src="Icons/fire.svg" width="20" alt="Fire Icon"> Trending Game
                 </h2>
             </div>
             <div class="game-catalog">
@@ -113,12 +128,13 @@
                         <h3>Resident Evil 9</h3>
                         <p class="tags">Aksi, Survival, Story, Horror</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 799.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Resident Evil 9"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -131,12 +147,13 @@
                         <h3>Resident Evil 7: Biohazard</h3>
                         <p class="tags">Survival, Horror</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 259.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Resident Evil 7: Biohazard"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -149,12 +166,13 @@
                         <h3>Ark Survival Evolved</h3>
                         <p class="tags">Aksi, Survival, Story</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 129.999</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Ark Survival Evolved"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -167,12 +185,13 @@
                         <h3>The Last Of Us</h3>
                         <p class="tags">Aksi, Survival, Story, Horror</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 879.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="The Last Of Us"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -185,20 +204,19 @@
                         <h3>Resident Evil 4 Remake</h3>
                         <p class="tags">Horror, Story, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 595.999</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Resident Evil 4 Remake"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
             </div>
         </section>
 
-
-        <!-- Kategori: Psychology -->
         <section id="psychology" class="game-category-section">
             <div class="section-header">
                 <h2 class="category-title">
@@ -215,11 +233,12 @@
                         <h3>Omori</h3>
                         <p class="tags">Psychological Horror, Story, RPG, Indie</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 108.999</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Omori" title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -232,12 +251,13 @@
                         <h3>A Space for the Unbound</h3>
                         <p class="tags">Psychology, Story, Slice of life</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 99.900</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="A Space for the Unbound"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -250,12 +270,13 @@
                         <h3>Layers of Fear</h3>
                         <p class="tags">Psychological Horror, Survival</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 245.999</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Layers of Fear"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -268,18 +289,18 @@
                         <h3>Silent Hill</h3>
                         <p class="tags">Horror, Psychology, Gore</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 350.000</p>
                     </div>
                     <div class="card-action-group">
-                        <button class="btn-secondary">Beli</button>
+                        <a href="desc.html" class="btn-secondary" style="text-align: center;">Beli</a>
                         <button type="button" class="btn-cart-icon" data-game="Silent Hill" title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- Kategori: Fighting -->
         <section id="fighting" class="game-category-section">
             <div class="section-header">
                 <h2 class="category-title">
@@ -296,11 +317,12 @@
                         <h3>Tekken 8</h3>
                         <p class="tags">Fighting, Story</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 699.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Tekken 8" title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -313,12 +335,13 @@
                         <h3>Jojo all star battle R</h3>
                         <p class="tags">Fighting, Action, Anime</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 499.000</p>
                     </div>
                     <div class="card-action-group">
-                        <button class="btn-secondary">Beli</button>
+                        <a href="desc2.html" class="btn-secondary" style="text-align: center;">Beli</a>
                         <button type="button" class="btn-cart-icon" data-game="Jojo all star battle R"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -331,12 +354,13 @@
                         <h3>Mortal Kombat 11</h3>
                         <p class="tags">Fighting, Action, Adventure</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 539.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Mortal Kombat 11"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -347,14 +371,15 @@
                     </div>
                     <div class="game-info">
                         <h3>naruto ultimate ninja storm 4</h3>
-                        <p class="tags">Fighting, Action,</p>
+                        <p class="tags">Fighting, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 220.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="naruto ultimate ninja storm 4"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -368,30 +393,32 @@
                         <h3>Demon slayer: the hinokami chronicles 2</h3>
                         <p class="tags">Fighting, Action, Adventure</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 799.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Demon slayer: the hinokami chronicles 2"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
 
                 <article class="game-card">
                     <div class="img-wrapper">
-                        <img src="img/DragonBall.jpg" alt="Dragon Ball Spreading Zero" class="game-thumbnail">
+                        <img src="img/DragonBall.jpg" alt="Dragon Ball Sparking Zero" class="game-thumbnail">
                     </div>
                     <div class="game-info">
                         <h3>dragon ball sparking zero</h3>
-                        <p class="tags">Fighting, Action,</p>
+                        <p class="tags">Fighting, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 699.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="dragon ball sparking zero"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -403,14 +430,15 @@
                     </div>
                     <div class="game-info">
                         <h3>demon slayer the hinokami chronicles</h3>
-                        <p class="tags">Fighting, Action,</p>
+                        <p class="tags">Fighting, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 599.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="demon slayer the hinokami chronicles"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -423,23 +451,23 @@
                         <h3>Street Fighter 6</h3>
                         <p class="tags">Fighting, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 534.999</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Street Fighter 6"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- Kategori: MMROGP -->
         <section id="MMROGP" class="game-category-section">
             <div class="section-header">
                 <h2 class="category-title">
-                    <img src="icons/swords.svg" alt="Sword Icon" width="20">
+                    <img src="Icons/swords.svg" alt="Sword Icon" width="20">
                     MMORPG & RPG
                 </h2>
             </div>
@@ -452,12 +480,13 @@
                         <h3>Final Fantasy XVI</h3>
                         <p class="tags">RPG, Story</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Rp 729.000</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="Final Fantasy XVI"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
@@ -470,20 +499,19 @@
                         <h3>the seven deadly sins origin</h3>
                         <p class="tags">RPG, Action</p>
                         <p class="release-date">Dirilis : 27 Feb 2026</p>
+                        <p class="game-price">Gratis (Free to Play)</p>
                     </div>
                     <div class="card-action-group">
                         <button class="btn-secondary">Beli</button>
                         <button type="button" class="btn-cart-icon" data-game="the seven deadly sins origin"
                             title="Tambah ke Keranjang">
-                            <img src="icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
+                            <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
                 </article>
             </div>
         </section>
 
-
-        <!-- Kategori Berita -->
         <section id="berita" class="news-section">
             <h2 class="category-title">
                 <img src="Icons/fluent-color--news-28.svg" alt="Newspaper Icon" width="20">
@@ -515,7 +543,6 @@
                 </article>
             </div>
         </section>
-
 
     </main>
 
@@ -557,7 +584,6 @@
         </div>
     </footer>
 
-    <!-- Modal Keranjang -->
     <div class="cart-modal" id="cart-modal">
         <div class="cart-modal-content">
             <div class="cart-modal-header">
@@ -570,12 +596,12 @@
         </div>
     </div>
 
-    <!-- Pop-up Notifikasi Keranjang -->
     <div class="cart-toast" id="cart-toast">
         <span class="cart-toast-icon" id="cart-toast-icon">✓</span>
         <span id="cart-toast-text"></span>
     </div>
 
-</body>
+    <script src="script.js"></script>
 
+</body>
 </html>

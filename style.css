@@ -1,3 +1,16 @@
+:root {
+    --primary-color: #00e5ff;
+    --primary-hover: #00b3cc;
+    --bg-card: #161a20;
+    --bg-input: #1f242d;
+    --text-white: #ffffff;
+    --text-gray: #a0a6b5;
+    --border-color: rgba(255, 255, 255, 0.08);
+    --accent-red: #ff3366;
+    --radius: 10px;
+    --transition: all 0.3s ease;
+}
+
 *, *::before, *::after {
     margin: 0;
     padding: 0;
@@ -159,15 +172,19 @@ a {
 
 .hero-banner {
     position: relative;
-    background: url('img/wukong.jpg') center/cover no-repeat;
+    background-color: #0d1117;
+    background-image: url('img/wukong.jpg'), url('img/wukong.jpg');
+    background-position: right center, center center;
+    background-size: contain, cover;
+    background-repeat: no-repeat, no-repeat;
     border-radius: 4px;
-    min-height: 420px;
+    height: 400px;
     display: flex;
     align-items: flex-end;
     overflow: hidden;
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: none;
     transition: all 0.3s ease;
-    width: 100%; 
+    width: 100%;
 }
 
 .hero-banner:hover {
@@ -176,9 +193,12 @@ a {
 
 .hero-overlay {
     position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(15, 20, 25, 0.95) 0%, rgba(15, 20, 25, 0.6) 50%, rgba(15, 20, 25, 0.2) 100%),
-                linear-gradient(180deg, transparent 40%, rgba(15, 20, 25, 0.98) 100%);
+    inset: -20px;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    -webkit-mask-image: linear-gradient(90deg, #000 45%, transparent 72%);
+    mask-image: linear-gradient(90deg, #000 45%, transparent 72%);
+    background: linear-gradient(90deg, rgba(13, 17, 23, 0.94) 0%, rgba(13, 17, 23, 0.8) 48%, transparent 75%);
 }
 
 .hero-content {
@@ -466,7 +486,6 @@ a {
     font-size: 12px;
 }
 
-/* --- LOGIN PAGE STYLES --- */
 .login-page {
     display: flex;
     justify-content: center;
@@ -535,7 +554,6 @@ a {
     .sidebar-games { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* --- TAMBAHAN TOMBOL KERANJANG & MODAL --- */
 .header-actions {
     display: flex;
     align-items: center;
@@ -699,7 +717,6 @@ a {
     border: 1px solid rgba(255, 255, 255, 0.12);
 }
 
-/* --- POP-UP NOTIFIKASI KERANJANG POJOK KANAN BAWAH --- */
 .cart-toast {
     position: fixed;
     bottom: 24px;
@@ -756,14 +773,16 @@ a {
     }
 }
 
-.btn-cart-header {
-    position: relative;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    background-color: rgb(110, 107, 107);
-    
+.hero-price {
+    color: #00e5ff;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.game-price {
+    color: #00e5ff;
+    font-size: 13.5px;
+    font-weight: 700;
+    margin-bottom: 12px;
 }
