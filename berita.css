@@ -1,0 +1,60 @@
+.btn-kembali {
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-kembali::before {
+    content: "↩ ";
+}
+
+.btn-kembali:hover {
+    color: #00e5ff;
+}
+
+.berita {
+    max-width: 900px;
+    margin: 40px auto 80px;
+}
+
+.banner-berita {
+    height: 220px;
+    margin-bottom: 30px;
+    border: 3px solid white;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.banner-berita img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.judul-berita h1 {
+    font-size: 28px;
+    padding-bottom: 14px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+.isi-berita p,
+.isi-berita li {
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.isi-berita ol {
+    margin-left: 22px;
+}
+
+@media (max-width: 768px) {
+    .judul-berita h1 {
+        font-size: 22px;
+    }
+
+    .banner-berita {
+        height: 150px;
+    }
+}

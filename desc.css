@@ -1,0 +1,90 @@
+.btn-kembali {
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-kembali::before {
+    content: "↩ ";
+}
+
+.btn-kembali:hover {
+    color: #00e5ff;
+}
+
+.detail-game {
+    display: flex;
+    gap: 50px;
+    padding: 50px 0 80px;
+}
+
+.cover-game img {
+    display: block;
+    width: 320px;
+    border-radius: 8px;
+}
+
+.info-game {
+    width: 500px;
+}
+
+.info-game h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid gray;
+}
+
+.deskripsi {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.rating-img {
+    width: 40px;
+}
+
+.rating-info small {
+    display: block;
+    font-size: 11px;
+    color: gray;
+}
+
+.harga {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.btn-beli {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ff5a1f;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-beli.sudah-dibeli {
+    background-color: #0a84ff;
+    cursor: default;
+}
+
+@media (max-width: 768px) {
+    .detail-game {
+        flex-direction: column;
+    }
+
+    .cover-game img,
+    .info-game {
+        width: 100%;
+    }
+}
