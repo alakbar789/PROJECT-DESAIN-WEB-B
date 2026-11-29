@@ -534,7 +534,6 @@ a {
     .logo-and-nav-wrapper { gap: 10px; }
     .sidebar-games { grid-template-columns: repeat(2, 1fr); }
 }
-<<<<<<< HEAD
 
 /* --- TAMBAHAN TOMBOL KERANJANG & MODAL --- */
 .header-actions {
@@ -756,5 +755,15 @@ a {
         box-shadow: 0 10px 28px rgba(0, 0, 0, 0.75), 0 0 26px rgba(0, 229, 255, 0.65);
     }
 }
-=======
->>>>>>> 2326fb1 (update codingan tubes dw)
+
+.btn-cart-header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(110, 107, 107);
+    
+}
