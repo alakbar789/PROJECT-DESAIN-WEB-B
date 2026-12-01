@@ -5,7 +5,15 @@
 }
 
 .btn-kembali::before {
-    content: "↩ ";
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    background-color: white;
+    -webkit-mask: url("../Icons/Back.svg");
+    mask: url("../Icons/Back.svg");
 }
 
 .btn-kembali:hover {
