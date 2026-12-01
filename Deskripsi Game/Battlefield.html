@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Hill - GGAMES Store</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="desc.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-and-nav-wrapper">
+                <div class="logo">
+                    <h2><span class="highlight">G</span>GAMES</h2>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../indeks.html" class="active">STORE</a>
+                    <a href="../indeks.html#about">About us</a>
+                    <a href="../indeks.html#contact">Contact</a>
+                </nav>
+            </div>
+
+            <a href="../indeks.html" class="btn-kembali">Kembali</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="detail-game">
+
+            <figure class="cover-game">
+                <img src="../img/BF6.jpg" alt="Cover game Battlefield 6" class="cover-img">
+            </figure>
+
+            <section class="info-game">
+                <h1>Battlefield 6</h1>
+
+                <p class="deskripsi">
+                    Battlefield 6 adalah game First-Person Shooter (FPS) bertema peperangan modern yang dikembangkan
+                    oleh kolaborasi tim Battlefield Studios dan diterbitkan oleh Electronic Arts (EA). Dirilis pada 10
+                    Oktober 2025 untuk PC (Windows), PlayStation 5, dan Xbox Series X/S, seri ke-18 dari waralaba
+                    Battlefield ini mengembalikan identitas klasik seri tersebut lewat sistem kelas tentara, skala
+                    pertempuran masif, serta kehancuran lingkungan yang dinamis.
+                </p>
+
+                <div class="rating">
+                    <img src="../img/iarc-16.png.png" alt="Rating IARC 16+" class="rating-img">
+                    <div class="rating-info">
+                        <strong>16+</strong>
+                        <small>Fighting, Action, 3D Arena</small>
+                    </div>
+                </div>
+
+                <p class="harga">Rp 799.000</p>
+
+                <button type="button" id="btn-beli" class="btn-beli">Beli Sekarang</button>
+            </section>
+
+        </article>
+
+    </main>
+
+    <script>
+        const btnBeli = document.getElementById("btn-beli");
+
+        btnBeli.addEventListener("click", function () {
+            btnBeli.textContent = "Sudah Dibeli";
+            btnBeli.disabled = true;
+            btnBeli.classList.add("sudah-dibeli");
+            alert("Game sudah dibeli");
+        });
+    </script>
+
+</body>
+
+</html>

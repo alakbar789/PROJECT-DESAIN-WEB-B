@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Hill - GGAMES Store</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="desc.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-and-nav-wrapper">
+                <div class="logo">
+                    <h2><span class="highlight">G</span>GAMES</h2>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../indeks.html" class="active">STORE</a>
+                    <a href="../indeks.html#about">About us</a>
+                    <a href="../indeks.html#contact">Contact</a>
+                </nav>
+            </div>
+
+            <a href="../indeks.html" class="btn-kembali">Kembali</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="detail-game">
+
+            <figure class="cover-game">
+                <img src="../img/final Fantasy.jpg" alt="Cover game Final Fantasy XVI" class="cover-img">
+            </figure>
+
+            <section class="info-game">
+                <h1>Final Fantasy XVI</h1>
+
+                <p class="deskripsi">
+                    Berlatar di dunia fiksi Valisthea, peradaban manusia bergantung pada kristal raksasa bernama
+                    Mothercrystals yang menyediakan energi sihir (aether). Namun, meluasnya wabah misterius bernama
+                    Blight yang mematikan daratan memicu konflik perebutan sumber daya antar enam negara besar. Pemain
+                    mengikuti kisah Clive Rosfield, putra sulung Adipati Agung Rosaria yang hidupnya hancur akibat
+                    tragedi berdarah yang melibatkan makhluk pemanggil raksasa bernama Eikon (seperti Ifrit dan
+                    Phoenix). Berbekal tekad membalas dendam dan melindungi sang adik, Joshua, perjalanan Clive
+                    berkembang menjadi upaya membebaskan umat manusia dari belenggu takdir kristal.
+                </p>
+
+                <div class="rating">
+                    <img src="../img/iarc-16.png.png" alt="Rating IARC 16+" class="rating-img">
+                    <div class="rating-info">
+                        <strong>16+</strong>
+                        <small>Fighting, Action</small>
+                    </div>
+                </div>
+
+                <p class="harga">Rp 729.000</p>
+
+                <button type="button" id="btn-beli" class="btn-beli">Beli Sekarang</button>
+            </section>
+
+        </article>
+
+    </main>
+
+    <script>
+        const btnBeli = document.getElementById("btn-beli");
+
+        btnBeli.addEventListener("click", function () {
+            btnBeli.textContent = "Sudah Dibeli";
+            btnBeli.disabled = true;
+            btnBeli.classList.add("sudah-dibeli");
+            alert("Game sudah dibeli");
+        });
+    </script>
+
+</body>
+
+</html>

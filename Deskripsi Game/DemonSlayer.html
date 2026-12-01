@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Hill - GGAMES Store</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="desc.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-and-nav-wrapper">
+                <div class="logo">
+                    <h2><span class="highlight">G</span>GAMES</h2>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../indeks.html" class="active">STORE</a>
+                    <a href="../indeks.html#about">About us</a>
+                    <a href="../indeks.html#contact">Contact</a>
+                </nav>
+            </div>
+
+            <a href="../indeks.html" class="btn-kembali">Kembali</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="detail-game">
+
+            <figure class="cover-game">
+                <img src="../img/Demon Slayer.jpg" alt="Cover game Demon Slayer" class="cover-img">
+            </figure>
+
+            <section class="info-game">
+                <h1>Demon Slayer: The Hinokami Chronicles</h1>
+
+                <p class="deskripsi">
+                    Demon Slayer: Kimetsu no Yaiba – The Hinokami Chronicles adalah game bergenre 3D arena fighter
+                    (pertarungan arena 3D) yang dikembangkan oleh CyberConnect2 dan diterbitkan oleh Aniplex (serta SEGA
+                    untuk rilis global). Game ini mengadaptasi cerita dari serial anime populer Demon Slayer: Kimetsu no
+                    Yaiba.
+                </p>
+
+                <div class="rating">
+                    <img src="../img/iarc-16.png.png" alt="Rating IARC 16+" class="rating-img">
+                    <div class="rating-info">
+                        <strong>16+</strong>
+                        <small>Fighting, Action, 3D Arena</small>
+                    </div>
+                </div>
+
+                <p class="harga">Rp 599.000</p>
+
+                <button type="button" id="btn-beli" class="btn-beli">Beli Sekarang</button>
+            </section>
+
+        </article>
+
+    </main>
+
+    <script>
+        const btnBeli = document.getElementById("btn-beli");
+
+        btnBeli.addEventListener("click", function () {
+            btnBeli.textContent = "Sudah Dibeli";
+            btnBeli.disabled = true;
+            btnBeli.classList.add("sudah-dibeli");
+            alert("Game sudah dibeli");
+        });
+    </script>
+
+</body>
+
+</html>
