@@ -136,7 +136,7 @@ if (heroBuyBtn && heroTitle) {
     });
 }
 
-// search.js - Fitur pencarian game GGAMES (terpisah dari script.js)
+// search.js - Fitur pencarian game GGAMES
 document.addEventListener('DOMContentLoaded', () => {
     const searchForm = document.querySelector('.search-form');
     const searchInput = document.querySelector('.search-form input');
