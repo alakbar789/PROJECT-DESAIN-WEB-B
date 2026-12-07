@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Silent Hill - GGAMES Store</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="desc.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-and-nav-wrapper">
+                <div class="logo">
+                    <h2><span class="highlight">G</span>GAMES</h2>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="../indeks.html" class="active">STORE</a>
+                    <a href="../indeks.html#about">About us</a>
+                    <a href="../indeks.html#contact">Contact</a>
+                </nav>
+            </div>
+
+            <a href="../indeks.html" class="btn-kembali">Kembali</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="detail-game">
+
+            <figure class="cover-game">
+                <img src="../img/SAO.jpg" alt="Cover game Echoes of Aincrad" class="cover-img">
+            </figure>
+
+            <section class="info-game">
+                <h1>Echoes of Aincrad</h1>
+
+                <p class="deskripsi">
+                    Berbeda dari seri game SAO sebelumnya yang berfokus pada Kirito, Echoes of Aincrad menempatkan
+                    pemain sebagai salah satu pemain biasa yang terjebak dalam permainan kematian Sword Art Online.
+                    Pemain memulai petualangan dari kota awal (Town of Beginnings) dan harus mengasah kemampuan
+                    berpedang, meracik strategi, serta menaklukkan lantai demi lantai Aincrad demi mencari jalan
+                    keluar—di mana kekalahan dalam pertarungan berarti kematian permanen di dalam cerita.
+                </p>
+
+                <div class="rating">
+                    <img src="../img/iarc-16.png.png" alt="Rating IARC 16+" class="rating-img">
+                    <div class="rating-info">
+                        <strong>16+</strong>
+                        <small>RPG, Story</small>
+                    </div>
+                </div>
+
+                <p class="harga">Rp799.000</p>
+
+                <button type="button" id="btn-beli" class="btn-beli">Beli Sekarang</button>
+            </section>
+
+        </article>
+
+    </main>
+
+    <script>
+        const btnBeli = document.getElementById("btn-beli");
+
+        btnBeli.addEventListener("click", function () {
+            btnBeli.textContent = "Sudah Dibeli";
+            btnBeli.disabled = true;
+            btnBeli.classList.add("sudah-dibeli");
+            alert("Game sudah dibeli");
+        });
+    </script>
+
+</body>
+
+</html>
