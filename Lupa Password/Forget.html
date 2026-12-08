@@ -1,11 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GGAMES - Lupa Password</title>
+    <link rel="stylesheet" href="Style.css">
 </head>
-<body>
-    
+
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2><span class="highlight">G</span>GAMES</h2>
+            <p id="form-subtitle">Atur ulang kata sandi akun GGAMES kamu</p>
+        </div>
+
+        <form id="forget-form">
+            <div class="input-group">
+                <label for="account">Email / Username Terdaftar</label>
+                <input type="text" id="account" placeholder="Masukkan email atau username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="new-password">Kata Sandi Baru</label>
+                <input type="password" id="new-password" placeholder="Minimal 6 karakter" minlength="6" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-new-password">Konfirmasi Kata Sandi Baru</label>
+                <input type="password" id="confirm-new-password" placeholder="Ulangi kata sandi baru" minlength="6" required>
+            </div>
+
+            <p id="error-msg" class="error-msg">Konfirmasi kata sandi baru tidak cocok!</p>
+
+            <button type="submit" class="btn-auth-submit">PERBARUI PASSWORD</button>
+
+            <div class="auth-footer">
+                <p>Ingat kata sandi kamu? <a href="../login.html">Kembali ke Login</a></p>
+            </div>
+        </form>
+
+        <div id="success-box" class="success-box">
+            <div class="success-icon">✓</div>
+            <h3>Password Akun Berhasil Diperbarui!</h3>
+            <p id="success-desc">
+                Kata sandi akun kamu telah berhasil diganti. Silakan masuk kembali menggunakan kata sandi yang baru.
+            </p>
+            <div class="countdown-text">
+                Otomatis kembali ke halaman Login dalam <span id="countdown">20</span> detik...
+            </div>
+            <a href="../login.html" class="btn-back-login">KEMBALI KE MENU LOGIN</a>
+        </div>
+    </div>
+
+    <script>
+        const forgetForm = document.getElementById("forget-form");
+        const successBox = document.getElementById("success-box");
+        const formSubtitle = document.getElementById("form-subtitle");
+        const successDesc = document.getElementById("success-desc");
+        const errorMsg = document.getElementById("error-msg");
+        const countdownEl = document.getElementById("countdown");
+
+        forgetForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const account = document.getElementById("account").value.trim();
+            const newPassword = document.getElementById("new-password").value;
+            const confirmNewPassword = document.getElementById("confirm-new-password").value;
+
+            if (newPassword !== confirmNewPassword) {
+                errorMsg.style.display = "block";
+                return;
+            }
+
+            errorMsg.style.display = "none";
+
+            forgetForm.style.display = "none";
+            formSubtitle.textContent = "Pembaruan Password Berhasil";
+            successDesc.textContent = `Kata sandi untuk akun "${account}" berhasil diperbarui. Silakan masuk kembali menggunakan password baru kamu.`;
+            successBox.style.display = "block";
+
+            let timeLeft = 20;
+            countdownEl.textContent = timeLeft;
+
+            const timer = setInterval(function () {
+                timeLeft -= 1;
+                countdownEl.textContent = timeLeft;
+
+                if (timeLeft <= 0) {
+                    clearInterval(timer);
+                    window.location.href = "../login.html";
+                }
+            }, 1000);
+        });
+    </script>
+
 </body>
+
 </html>

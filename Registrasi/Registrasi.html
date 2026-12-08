@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGAMES - Registrasi Akun</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="auth-container">
+        <div class="auth-header">
+            <h2><span class="highlight">G</span>GAMES</h2>
+            <p id="form-subtitle">Buat akun baru untuk mulai mengoleksi game impianmu</p>
+        </div>
+
+        <form id="register-form">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Masukkan username" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email (Opsional)</label>
+                 <input type="email" id="email" placeholder="Masukkan alamat email (Opsional)">
+            </div>
+
+            <div class="input-group">
+                <label for="password">Kata Sandi</label>
+                <input type="password" id="password" placeholder="Minimal 6 karakter" minlength="6" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Konfirmasi Kata Sandi</label>
+                <input type="password" id="confirm-password" placeholder="Ulangi kata sandi" minlength="6" required>
+            </div>
+
+            <p id="error-msg" class="error-msg">Konfirmasi kata sandi tidak cocok!</p>
+
+            <button type="submit" class="btn-auth-submit">DAFTAR SEKARANG</button>
+
+            <div class="auth-footer">
+                <p>Sudah punya akun? <a href="../login.html">Masuk di sini</a></p>
+            </div>
+        </form>
+
+        <div id="success-box" class="success-box">
+            <div class="success-icon">✓</div>
+            <h3>Akun Sudah Teregistrasi!</h3>
+            <p id="success-desc">
+                Selamat bergabung di GGAMES! Akun kamu berhasil dibuat dan siap digunakan untuk berbelanja game.
+            </p>
+            <div class="countdown-text">
+                Otomatis kembali ke halaman Login dalam <span id="countdown">20</span> detik...
+            </div>
+            <a href="../login.html" class="btn-back-login">KEMBALI KE MENU LOGIN</a>
+        </div>
+    </div>
+
+    <script>
+        const registerForm = document.getElementById("register-form");
+        const successBox = document.getElementById("success-box");
+        const formSubtitle = document.getElementById("form-subtitle");
+        const successDesc = document.getElementById("success-desc");
+        const errorMsg = document.getElementById("error-msg");
+        const countdownEl = document.getElementById("countdown");
+
+        registerForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const username = document.getElementById("username").value.trim();
+            const password = document.getElementById("password").value;
+            const confirmPassword = document.getElementById("confirm-password").value;
+
+            if (password !== confirmPassword) {
+                errorMsg.style.display = "block";
+                return;
+            }
+
+            errorMsg.style.display = "none";
+
+            registerForm.style.display = "none";
+            formSubtitle.textContent = "Registrasi Berhasil";
+            successDesc.textContent = `Selamat datang, ${username}! Akun kamu sudah teregistrasi dan siap digunakan.`;
+            successBox.style.display = "block";
+
+            let timeLeft = 20;
+            countdownEl.textContent = timeLeft;
+
+            const timer = setInterval(function () {
+                timeLeft -= 1;
+                countdownEl.textContent = timeLeft;
+
+                if (timeLeft <= 0) {
+                    clearInterval(timer);
+                    window.location.href = "../login.html";
+                }
+            }, 1000);
+        });
+    </script>
+
+</body>
+
+</html>
