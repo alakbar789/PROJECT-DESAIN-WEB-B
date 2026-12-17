@@ -1,4 +1,24 @@
-let cart = [];
+// ===== Keranjang disimpan di localStorage supaya tidak hilang saat pindah halaman =====
+const CART_KEY = "gameStoreCart";
+
+function loadCart() {
+    try {
+        const data = JSON.parse(localStorage.getItem(CART_KEY));
+        return Array.isArray(data) ? data : [];
+    } catch (e) {
+        return [];
+    }
+}
+
+function saveCart() {
+    try {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    } catch (e) {
+        // localStorage tidak tersedia (mis. mode privat) -> keranjang hanya di memori
+    }
+}
+
+let cart = loadCart();
 let toastTimer;
 
 const cartButtons = document.querySelectorAll(".btn-cart-icon");
@@ -56,8 +76,27 @@ function updateCartUI() {
 
 function removeFromCart(index) {
     cart.splice(index, 1);
+    saveCart();
     updateCartUI();
 }
+
+// Tampilkan isi keranjang yang tersimpan saat halaman dibuka
+updateCartUI();
+
+// Sinkronkan saat halaman dipulihkan dari tombol Back browser (bfcache)
+// atau saat keranjang diubah di tab lain
+window.addEventListener("pageshow", (e) => {
+    if (e.persisted) {
+        cart = loadCart();
+        updateCartUI();
+    }
+});
+window.addEventListener("storage", (e) => {
+    if (e.key === CART_KEY) {
+        cart = loadCart();
+        updateCartUI();
+    }
+});
 
 cartButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -69,6 +108,7 @@ cartButtons.forEach((btn) => {
         }
 
         cart.push(gameName);
+        saveCart();
         updateCartUI();
         showCartPopup(`"${gameName}" berhasil ditambahkan ke keranjang!`, "✓");
     });
@@ -131,11 +171,11 @@ if (heroBuyBtn && heroTitle) {
             return;
         }
         cart.push(currentHeroGame);
+        saveCart();
         updateCartUI();
         showCartPopup(`"${currentHeroGame}" berhasil ditambahkan ke keranjang!`, "✓");
     });
 }
-
 
 document.addEventListener('DOMContentLoaded', () => {
     const searchForm = document.querySelector('.search-form');
