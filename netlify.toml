@@ -1,0 +1,10 @@
+# Plain static site (HTML/CSS/vanilla JS) — no framework, no dependencies,
+# so there is no build command. Files are served straight from the repo root.
+[build]
+  publish = "."
+
+# The homepage is named indeks.html (not index.html), so serve it at "/".
+[[redirects]]
+  from = "/"
+  to = "/indeks.html"
+  status = 200
