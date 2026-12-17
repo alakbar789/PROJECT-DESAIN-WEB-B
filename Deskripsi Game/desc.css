@@ -86,13 +86,18 @@
     cursor: default;
 }
 
+@media (max-width: 992px) {
+    .detail-game { gap: 32px; }
+    .cover-game img { width: 260px; }
+    .info-game { width: auto; flex: 1; }
+    .info-game h1 { font-size: 32px; }
+}
 @media (max-width: 768px) {
-    .detail-game {
-        flex-direction: column;
-    }
-
-    .cover-game img,
-    .info-game {
-        width: 100%;
-    }
+    .detail-game { flex-direction: column; gap: 22px; padding: 24px 0 48px; }
+    .cover-game img { width: 100%; max-height: 360px; object-fit: cover; }
+    .info-game { width: 100%; }
+    .info-game h1 { font-size: 26px; margin-bottom: 14px; padding-bottom: 8px; }
+    .deskripsi { font-size: 14px; line-height: 1.7; }
+    .harga { font-size: 18px; color: #00e5ff; margin-bottom: 12px; }
+    .btn-beli { padding: 15px; font-size: 15px; }
 }

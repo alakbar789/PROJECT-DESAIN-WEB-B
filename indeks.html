@@ -17,10 +17,11 @@
                     <h2><span class="highlight">G</span>GAMES</h2>
                 </div>
 
-                <nav class="main-nav">
+                <nav class="main-nav" id="main-nav">
                     <a href="#store" class="active">STORE</a>
                     <a href="#about">About us</a>
                     <a href="#contact">Contact</a>
+                    <a href="login.html" class="nav-logout">LOG OUT</a>
                 </nav>
             </div>
 
@@ -31,6 +32,9 @@
                 </button>
                 <a href="login.html" class="btn-logout">LOG OUT</a>
             </div>
+            <button type="button" class="menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -39,7 +43,7 @@
             <div class="top-bar">
                 <form action="#" class="search-form">
                     <span class="search-icon">
-                        <img src="Icons/search.svg" alt="Search">
+                        <img src="Icons/Search.svg" alt="Search">
                     </span>
                     <input type="text" placeholder="Cari game favoritmu di sini...">
                 </form>
@@ -72,6 +76,7 @@
                             <p>FPS / Action</p>
                             <a href="Deskripsi Game/Battlefield.html" class="btn-secondary"
                                 style="text-align: center;">Beli</a>
+                            <button type="button" class="btn-side-cart"  title="Tambah ke Keranjang"></button>
                         </div>
                     </div>
                     <div class="side-item" data-title="Monster Hunter Wilds" data-img="img/monster.jpg"
@@ -206,8 +211,7 @@
                     </div>
                     <div class="card-action-group">
                         <a href="Deskripsi Game/GTA6.html" class="btn-secondary" style="text-align: center;">Beli</a>
-                        <button type="button" class="btn-cart-icon" data-game="GTA VI"
-                            title="Tambah ke Keranjang">
+                        <button type="button" class="btn-cart-icon" data-game="GTA VI" title="Tambah ke Keranjang">
                             <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
                         </button>
                     </div>
@@ -310,7 +314,7 @@
                         <p class="game-price">Rp 350.000</p>
                     </div>
                     <div class="card-action-group">
-                        <a href="Deskripsi Game/SilentHill.html" class="btn-secondary"
+                        <a href="Deskripsi Game/silentHill.html" class="btn-secondary"
                             style="text-align: center;">Beli</a>
                         <button type="button" class="btn-cart-icon" data-game="Silent Hill" title="Tambah ke Keranjang">
                             <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
@@ -357,7 +361,7 @@
                         <p class="game-price">Rp 499.000</p>
                     </div>
                     <div class="card-action-group">
-                        <a href="Deskripsi Game/Jojo.html" class="btn-secondary" style="text-align: center;">Beli</a>
+                        <a href="Deskripsi Game/jojo.html" class="btn-secondary" style="text-align: center;">Beli</a>
                         <button type="button" class="btn-cart-icon" data-game="Jojo all star battle R"
                             title="Tambah ke Keranjang">
                             <img src="Icons/keranjang.svg" alt="Tambah ke Keranjang" width="16" height="16">
@@ -534,7 +538,7 @@
 
                 <article class="game-card">
                     <div class="img-wrapper">
-                        <img src="img/Sword of Justice.jpg" alt="Sword of Justice" class="game-thumbnail">
+                        <img src="img/SWORD OF JUSTICE.jpg" alt="Sword of Justice" class="game-thumbnail">
                     </div>
                     <div class="game-info">
                         <h3> Sword of Justice</h3>
@@ -587,7 +591,7 @@
                     <div class="news-content">
                         <h3>Resident evil 9 meraup banyak keuntungan dari negara Indonesia karena 5 Youtuber
                             ini.</h3>
-                        <a href="/Berita/berita.html" class="read-more">Baca Selengkapnya →</a>
+                        <a href="Berita/berita.html" class="read-more">Baca Selengkapnya →</a>
                     </div>
                 </article>
 
@@ -599,7 +603,7 @@
                     <div class="news-content">
                         <h3>Diskon Besar-Besaran akan hadir sebentar lagi, Banyak peminat game menunggu-nunggu.
                         </h3>
-                        <a href="/Berita/SummerSale.html" class="read-more">Baca Selengkapnya →</a>
+                        <a href="Berita/SummerSale.html" class="read-more">Baca Selengkapnya →</a>
                     </div>
                 </article>
             </div>
@@ -662,6 +666,7 @@
         <span id="cart-toast-text"></span>
     </div>
 
+    <script src="menu.js"></script>
     <script src="script.js"></script>
 
 </body>

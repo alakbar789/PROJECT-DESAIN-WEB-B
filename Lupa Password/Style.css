@@ -191,3 +191,11 @@ body.auth-page {
     background-color: #00b3cc;
     box-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
 }
+
+@media (max-width: 480px) {
+    body.auth-page { padding: 14px; align-items: flex-start; }
+    .auth-container { padding: 26px 20px; margin-top: 16px; }
+    .auth-header h2 { font-size: 28px; }
+    .input-group input { font-size: 16px; }
+    .btn-auth-submit, .btn-back-login { padding: 14px; }
+}

@@ -16,7 +16,7 @@
                     <h2><span class="highlight">G</span>GAMES</h2>
                 </div>
 
-                <nav class="main-nav">
+                <nav class="main-nav" id="main-nav">
                     <a href="../indeks.html" class="active">STORE</a>
                     <a href="../indeks.html#about">About us</a>
                     <a href="../indeks.html#contact">Contact</a>
@@ -24,6 +24,9 @@
             </div>
 
             <a href="../indeks.html" class="btn-kembali">Kembali</a>
+            <button type="button" class="menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
@@ -72,6 +75,8 @@
             alert("Game sudah dibeli");
         });
     </script>
+
+    <script src="../menu.js"></script>
 
 </body>
 </html>

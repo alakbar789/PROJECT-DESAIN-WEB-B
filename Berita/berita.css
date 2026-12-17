@@ -49,12 +49,14 @@
     margin-left: 22px;
 }
 
+@media (max-width: 992px) {
+    .berita { margin: 30px auto 60px; }
+    .banner-berita { height: 200px; }
+}
 @media (max-width: 768px) {
-    .judul-berita h1 {
-        font-size: 22px;
-    }
-
-    .banner-berita {
-        height: 150px;
-    }
+    .berita { margin: 20px auto 48px; }
+    .judul-berita h1 { font-size: 20px; line-height: 1.4; }
+    .banner-berita { height: 150px; margin-bottom: 20px; border-width: 2px; border-radius: 12px; }
+    .isi-berita p, .isi-berita li { text-align: left; font-size: 14px; line-height: 1.7; }
+    .isi-berita ol { margin-left: 18px; }
 }

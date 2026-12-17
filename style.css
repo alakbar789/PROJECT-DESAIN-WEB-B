@@ -547,12 +547,6 @@ a {
 .login-footer { text-align: center; margin-top: 25px; font-size: 13px; color: #a0a6b5; }
 .login-footer a { color: #00e5ff; font-weight: 600; }
 
-@media (max-width: 768px) {
-    .featured-section { grid-template-columns: 1fr; }
-    .header-container, .logo-and-nav-wrapper { flex-direction: column; gap: 15px; }
-    .logo-and-nav-wrapper { gap: 10px; }
-    .sidebar-games { grid-template-columns: repeat(2, 1fr); }
-}
 
 .header-actions {
     display: flex;
@@ -785,4 +779,197 @@ a {
     font-size: 13.5px;
     font-weight: 700;
     margin-bottom: 12px;
+}
+
+/* bagian RESPONSIVE */
+img { max-width: 100%; }
+.btn-side-cart:empty { display: none; }
+
+/* tombol hamburger */
+.menu-toggle, .nav-logout { display: none; }
+
+.menu-toggle {
+    width: 42px;
+    height: 42px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+.menu-toggle:hover, .menu-open .menu-toggle { border-color: var(--primary-color); }
+.menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #ffffff;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.2s ease, background 0.3s ease;
+}
+.menu-open .menu-toggle span { background: var(--primary-color); }
+.menu-open .menu-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
+.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/*  (desktop) */
+@media (min-width: 1440px) {
+    .container { max-width: 1360px; }
+    .hero-banner { height: 460px; }
+    .game-catalog { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+}
+
+/* Laptop */
+@media (max-width: 1100px) {
+    .logo-and-nav-wrapper { gap: 28px; }
+    .main-nav { gap: 18px; }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .sidebar-games { grid-template-columns: repeat(2, 1fr); }
+    .hero-banner { height: 360px; }
+    .hero-title { font-size: 28px; }
+    .hero-content { max-width: 470px; }
+}
+@media (min-width: 769px) and (max-width: 992px) {
+    .game-catalog { grid-template-columns: repeat(3, 1fr); }
+    .img-wrapper { height: 130px; }
+    .top-bar { margin: 22px 0; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    html, body { overflow-x: hidden; }
+    .container { padding: 0 16px; }
+
+    /* Header: logo | keranjang | hamburger, menu turun di bawahnya */
+    .main-header { padding: 10px 0; }
+    .header-container { flex-wrap: wrap; align-items: center; }
+    .logo-and-nav-wrapper { display: contents; }
+    .logo { order: 1; margin-right: auto; }
+    .logo h2 { font-size: 22px; }
+    .header-actions, .header-container > .btn-kembali { order: 2; }
+    .header-actions { gap: 10px; }
+    .header-actions .btn-logout { display: none; }
+    .btn-cart-header { padding: 8px 12px; height: 42px; }
+    .header-container > .btn-kembali { margin-right: 4px; padding: 8px 4px; }
+    .menu-toggle { order: 3; display: flex; margin-left: 12px; }
+
+    .main-nav {
+        order: 4;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        visibility: hidden;
+        transition: max-height 0.35s ease, opacity 0.25s ease, visibility 0.35s;
+    }
+    .menu-open .main-nav {
+        max-height: 320px;
+        opacity: 1;
+        visibility: visible;
+        margin-top: 10px;
+        padding-bottom: 4px;
+        border-top: 1px solid var(--border-color);
+    }
+    .main-nav a {
+        padding: 14px 6px;
+        font-size: 14px;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .main-nav a.nav-logout {
+        display: block;
+        margin-top: 12px;
+        padding: 11px;
+        text-align: center;
+        border: 2px solid var(--accent-red);
+        border-radius: 30px;
+        color: var(--accent-red);
+        font-weight: 600;
+    }
+    .main-nav a.nav-logout:hover { background: var(--accent-red); color: #fff; }
+
+    /* Search + menu Jelajahi/Berita */
+    .top-bar { flex-direction: column; align-items: stretch; gap: 14px; margin: 18px 0; }
+    .search-form { max-width: none; width: 100%; }
+    .search-form input { font-size: 16px; }
+    .sub-nav { justify-content: space-around; border-bottom: 1px solid var(--border-color); }
+    .sub-nav a { flex: 1; text-align: center; padding: 8px 0; }
+
+    .featured-section { padding: 10px; margin-bottom: 32px; gap: 10px; }
+    .hero-banner {
+        height: 340px;
+        background-size: cover, cover !important;
+        background-position: center top, center top !important;
+    }
+    .hero-overlay {
+        -webkit-mask-image: linear-gradient(0deg, #000 35%, transparent 70%);
+        mask-image: linear-gradient(0deg, #000 35%, transparent 70%);
+        background: linear-gradient(0deg, rgba(13, 17, 23, 0.95) 0%, rgba(13, 17, 23, 0.7) 45%, transparent 85%);
+    }
+    .hero-content { padding: 16px; max-width: 100%; }
+    .hero-title { font-size: 22px; }
+    .hero-description {
+        font-size: 12.5px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+    .hero-price { font-size: 16px; margin-bottom: 0; }
+
+    .sidebar-games { gap: 8px; }
+    .side-item { flex-direction: column; align-items: stretch; gap: 8px; padding: 8px; }
+    .side-item:hover { transform: none; }
+    .side-game-img { width: 100%; height: 70px; }
+    .side-info { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+    .side-info .btn-secondary { display: block; padding: 9px; }
+
+    .game-category-section { margin-bottom: 32px; }
+    .category-title { font-size: 18px; }
+    .game-catalog { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .game-card { padding: 8px; }
+    .game-card:hover { transform: none; }
+    .img-wrapper { height: 95px; margin-bottom: 8px; }
+    .game-info h3 { font-size: 13px; line-height: 1.3; }
+    .tags { font-size: 10.5px; }
+    .release-date { font-size: 10px; margin-bottom: 8px; }
+    .game-price { font-size: 12.5px; margin-bottom: 8px; }
+    .card-action-group { gap: 6px; }
+    .card-action-group .btn-secondary { padding: 9px 4px; }
+    .btn-cart-icon { padding: 9px 10px; min-width: 38px; }
+
+    .news-grid { grid-template-columns: 1fr; gap: 14px; }
+    .news-img-wrapper { height: 150px; }
+    .news-content { padding: 16px; }
+    .footer-wrapper { padding-top: 28px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 16px; }
+
+    .cart-modal-content { width: 92%; max-height: 80vh; overflow-y: auto; padding: 16px; }
+    .cart-item { gap: 10px; }
+    .remove-cart-item { padding: 6px 12px; font-size: 12px; }
+    .cart-toast { left: 12px; right: 12px; bottom: 12px; font-size: 12.5px; }
+
+    .login-page { padding: 16px; }
+    .login-container { padding: 28px 22px; }
+    .login-header h2 { font-size: 28px; }
+    .login-container input[type="text"], .login-container input[type="password"] { font-size: 16px; }
+    .form-actions { flex-wrap: wrap; gap: 10px; }
+    .btn-login-submit { padding: 14px; }
+}
+
+/* HP  */
+@media (max-width: 380px) {
+    .hero-banner { height: 320px; }
+    .hero-title { font-size: 20px; }
+    .img-wrapper { height: 85px; }
+    .side-game-img { height: 60px; }
 }
